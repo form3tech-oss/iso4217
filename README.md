@@ -1,2 +1,6 @@
-# iso4217
-Fork of an iso4217 library for Form3 use.
+iso4217
+=======
+
+[![Go Reference](https://pkg.go.dev/badge/github.com/rmg/iso4217.svg)](https://pkg.go.dev/github.com/rmg/iso4217)
+
+Golang convenience library containing ISO 4217 currency codes
